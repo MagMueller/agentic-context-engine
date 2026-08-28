@@ -1,0 +1,31 @@
+docs/concepts/insight-levels.md
+  s_86d24eaeebcb12::t_dcc617b8603a1c 57
+docs/getting-started/quick-start.md
+  s_86d24eaeebcb12::t_1e5ac4bc8e2d38 62
+docs/concepts/overview.md
+  s_86d24eaeebcb12::t_dcc617b8603a1c 87
+docs/design/ACE_REFERENCE.md
+  s_86d24eaeebcb12::t_0d4239b47c745e 985
+docs/integrations/browser-use.md
+  s_86d24eaeebcb12::t_1e5ac4bc8e2d38 15,87
+docs/guides/integration.md
+  s_86d24eaeebcb12::t_1e5ac4bc8e2d38 28
+ace/runners/browser_use.py
+  s_86d24eaeebcb12::t_dcc617b8603a1c 42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "8e037f2238d40bcdd7b0e1edfbd92eacd00c280c",
+  "prompts": {},
+  "sessions": {
+    "s_86d24eaeebcb12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a005bc-1d17-73c3-b1f5-38259988bc61",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "MagMueller <mamagnus00@gmail.com>"
+    }
+  }
+}
