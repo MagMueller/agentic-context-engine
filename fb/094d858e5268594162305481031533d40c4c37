@@ -1,0 +1,25 @@
+tests/test_browser_use_integration.py
+  s_86d24eaeebcb12::t_5f1512badab5aa 1-61
+docs/integrations/browser-use.md
+  s_86d24eaeebcb12::t_5f1512badab5aa 71
+ace/integrations/browser_use.py
+  s_86d24eaeebcb12::t_5f1512badab5aa 98
+docs/design/ACE_REFERENCE.md
+  s_86d24eaeebcb12::t_5f1512badab5aa 775-776
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "fb094d858e5268594162305481031533d40c4c37",
+  "prompts": {},
+  "sessions": {
+    "s_86d24eaeebcb12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a005bc-1d17-73c3-b1f5-38259988bc61",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "MagMueller <mamagnus00@gmail.com>"
+    }
+  }
+}
